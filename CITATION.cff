@@ -9,7 +9,7 @@ authors:
   - family-names: Hoffmann
     given-names: Paul
     affiliation: California State University, San Marcos
-repository-code: "https://github.com/ml-ai-edu/undergraduate-ai-literacy"
+repository-code: "https://github.com/ml-ai-edu/ai-lit"
 license: CC-BY-NC-4.0
 abstract: "Instructional materials for undergraduate AI literacy courses developed at UC San Diego and CSU San Marcos."
 keywords:
