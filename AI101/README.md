@@ -14,7 +14,7 @@ The course emphasizes critical thinking and philosophical inquiry alongside foun
 ## Course materials
 
 This directory contains selected instructional materials from the Spring 2026 offering.
-
+- **[Syllabus (PDF)](AI101_Syllabus.pdf):** Course syllabus.
 - **[Slides](Slides/):** Slides from selected class sessions.
 - **[Assessments and Activities](Assessments%20and%20Activities/):** Selected assessments and classroom activities.
 
