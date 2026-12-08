@@ -15,7 +15,7 @@ The course introduces the conceptual and technological foundations of artificial
 
 This directory contains selected instructional materials from the Spring 2026 offering.
 
-- **[Syllabus](Syllabus.md) ([PDF](Syllabus.pdf)):** Course structure, learning outcomes, weekly topics, assessments, and policies.
+- **[Syllabus](CSE%205%20-%20Syllabus.md) ([PDF](CSE%205%20-%20Syllabus.pdf)):** Course structure, learning outcomes, weekly topics, assessments, and policies.
 - **[Slides](Slides/):** Slides from selected lectures.
 - **[Worksheets](Worksheets/):** 18 worksheets supporting in-class activities and exploration.
 - **[Assessments](Assessments/):** Three take-home assignments and the final project.
