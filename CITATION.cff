@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use or adapt these materials, please cite this repository and the associated publication."
+title: "Undergraduate AI Literacy: Course Materials"
+type: dataset
+authors:
+  - family-names: Bonjour
+    given-names: Trevor
+    affiliation: University of California, San Diego
+  - family-names: Hoffmann
+    given-names: Paul
+    affiliation: California State University, San Marcos
+repository-code: "https://github.com/ml-ai-edu/undergraduate-ai-literacy"
+license: CC-BY-NC-4.0
+abstract: "Instructional materials for undergraduate AI literacy courses developed at UC San Diego and CSU San Marcos."
+keywords:
+  - AI literacy
+  - artificial intelligence education
+  - undergraduate education
+  - generative AI
+  - critical thinking
